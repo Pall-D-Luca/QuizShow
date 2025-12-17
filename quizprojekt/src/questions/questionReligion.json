@@ -1,0 +1,407 @@
+[
+  {
+    "id": 1,
+    "categorie": "religion",
+    "schwierigkeit": 1,
+    "frage": "Wie nennt man das heilige Buch des Christentums?",
+    "antworten": ["Bibel", "Koran", "Tora", "Veden"],
+    "richtigeAntwort": "Bibel"
+  },
+  {
+    "id": 2,
+    "categorie": "religion",
+    "schwierigkeit": 1,
+    "frage": "Wie heißt das heilige Buch des Islam?",
+    "antworten": ["Koran", "Bibel", "Tripitaka", "Zend Avesta"],
+    "richtigeAntwort": "Koran"
+  },
+  {
+    "id": 3,
+    "categorie": "religion",
+    "schwierigkeit": 1,
+    "frage": "Wie nennt man das religiöse Gebäude, in dem Christen beten?",
+    "antworten": ["Moschee", "Tempel", "Kirche", "Synagoge"],
+    "richtigeAntwort": "Kirche"
+  },
+  {
+    "id": 4,
+    "categorie": "religion",
+    "schwierigkeit": 1,
+    "frage": "Wie nennt man den Gott im Islam?",
+    "antworten": ["Allah", "Shiva", "Jehova", "Zeus"],
+    "richtigeAntwort": "Allah"
+  },
+  {
+    "id": 5,
+    "categorie": "religion",
+    "schwierigkeit": 1,
+    "frage": "Wer ist die zentrale Figur im Christentum?",
+    "antworten": ["Buddha", "Moses", "Jesus Christus", "Krishna"],
+    "richtigeAntwort": "Jesus Christus"
+  },
+  {
+    "id": 6,
+    "categorie": "religion",
+    "schwierigkeit": 1,
+    "frage": "Wie nennt man den heiligen Tag im Christentum am Ende der Woche?",
+    "antworten": ["Freitag", "Samstag", "Sonntag", "Montag"],
+    "richtigeAntwort": "Sonntag"
+  },
+  {
+    "id": 7,
+    "categorie": "religion",
+    "schwierigkeit": 1,
+    "frage": "Wie heißt das jüdische Gotteshaus?",
+    "antworten": ["Kirche", "Synagoge", "Tempel", "Pagode"],
+    "richtigeAntwort": "Synagoge"
+  },
+  {
+    "id": 8,
+    "categorie": "religion",
+    "schwierigkeit": 1,
+    "frage": "Welche Religion verehrt Buddha?",
+    "antworten": ["Islam", "Hinduismus", "Buddhismus", "Judentum"],
+    "richtigeAntwort": "Buddhismus"
+  },
+  {
+    "id": 9,
+    "categorie": "religion",
+    "schwierigkeit": 1,
+    "frage": "Wie nennt man den Fastenmonat im Islam?",
+    "antworten": ["Diwali", "Ramadan", "Hanukkah", "Ostern"],
+    "richtigeAntwort": "Ramadan"
+  },
+  {
+    "id": 10,
+    "categorie": "religion",
+    "schwierigkeit": 1,
+    "frage": "Wie heißt das Fest zur Geburt Jesu?",
+    "antworten": ["Ostern", "Pfingsten", "Weihnachten", "Erntedank"],
+    "richtigeAntwort": "Weihnachten"
+  },
+
+  {
+    "id": 11,
+    "categorie": "religion",
+    "schwierigkeit": 2,
+    "frage": "Wie nennt man das jüdische Fest zur Erinnerung an den Auszug aus Ägypten?",
+    "antworten": ["Purim", "Chanukka", "Pessach", "Jom Kippur"],
+    "richtigeAntwort": "Pessach"
+  },
+  {
+    "id": 12,
+    "categorie": "religion",
+    "schwierigkeit": 2,
+    "frage": "Welche Religion glaubt an die Wiedergeburt?",
+    "antworten": ["Christentum", "Islam", "Buddhismus", "Judentum"],
+    "richtigeAntwort": "Buddhismus"
+  },
+  {
+    "id": 13,
+    "categorie": "religion",
+    "schwierigkeit": 2,
+    "frage": "Wie heißt das zentrale Glaubensbekenntnis im Islam?",
+    "antworten": ["Schahada", "Shema", "Veda", "Kredo"],
+    "richtigeAntwort": "Schahada"
+  },
+  {
+    "id": 14,
+    "categorie": "religion",
+    "schwierigkeit": 2,
+    "frage": "Welche Religion verwendet die Veden als heilige Schriften?",
+    "antworten": ["Hinduismus", "Christentum", "Sikhismus", "Bahai"],
+    "richtigeAntwort": "Hinduismus"
+  },
+  {
+    "id": 15,
+    "categorie": "religion",
+    "schwierigkeit": 2,
+    "frage": "Welche spirituelle Praxis ist im Hinduismus weit verbreitet?",
+    "antworten": ["Yoga", "Taufe", "Rosenkranzbeten", "Bar Mizwa"],
+    "richtigeAntwort": "Yoga"
+  },
+  {
+    "id": 16,
+    "categorie": "religion",
+    "schwierigkeit": 2,
+    "frage": "Wie heißt das Oberhaupt der römisch-katholischen Kirche?",
+    "antworten": ["Rabbi", "Imam", "Papst", "Patriarch"],
+    "richtigeAntwort": "Papst"
+  },
+  {
+    "id": 17,
+    "categorie": "religion",
+    "schwierigkeit": 2,
+    "frage": "Welche Religion hat den Sabbat als heiligen Ruhetag?",
+    "antworten": ["Islam", "Christentum", "Judentum", "Buddhismus"],
+    "richtigeAntwort": "Judentum"
+  },
+  {
+    "id": 18,
+    "categorie": "religion",
+    "schwierigkeit": 2,
+    "frage": "Wie nennt man die christliche Feier zur Erinnerung an die Auferstehung Jesu?",
+    "antworten": ["Weihnachten", "Ostern", "Pfingsten", "Fronleichnam"],
+    "richtigeAntwort": "Ostern"
+  },
+  {
+    "id": 19,
+    "categorie": "religion",
+    "schwierigkeit": 2,
+    "frage": "Wie heißt das heilige Buch der Sikhs?",
+    "antworten": ["Guru Granth Sahib", "Tora", "Koran", "Bibel"],
+    "richtigeAntwort": "Guru Granth Sahib"
+  },
+  {
+    "id": 20,
+    "categorie": "religion",
+    "schwierigkeit": 2,
+    "frage": "Welche Religion verwendet Gebetsfahnen als Symbol?",
+    "antworten": ["Islam", "Buddhismus", "Christentum", "Sikhismus"],
+    "richtigeAntwort": "Buddhismus"
+  },
+
+  {
+    "id": 21,
+    "categorie": "religion",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man die islamische Pilgerfahrt nach Mekka?",
+    "antworten": ["Hadsch", "Umma", "Fatwa", "Zakat"],
+    "richtigeAntwort": "Hadsch"
+  },
+  {
+    "id": 22,
+    "categorie": "religion",
+    "schwierigkeit": 3,
+    "frage": "In welcher Sprache wurde der Tanach ursprünglich verfasst?",
+    "antworten": ["Latein", "Hebräisch", "Aramäisch", "Griechisch"],
+    "richtigeAntwort": "Hebräisch"
+  },
+  {
+    "id": 23,
+    "categorie": "religion",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man die Befreiung vom Kreislauf der Wiedergeburten im Buddhismus?",
+    "antworten": ["Nirwana", "Moksha", "Salvation", "Jannah"],
+    "richtigeAntwort": "Nirwana"
+  },
+  {
+    "id": 24,
+    "categorie": "religion",
+    "schwierigkeit": 3,
+    "frage": "Welche Religion glaubt an einen allmächtigen, aber formlosen Gott namens Brahman?",
+    "antworten": ["Islam", "Judentum", "Hinduismus", "Bahai"],
+    "richtigeAntwort": "Hinduismus"
+  },
+  {
+    "id": 25,
+    "categorie": "religion",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man das Konzept des moralischen Ursache-Wirkungs-Gesetzes im Hinduismus und Buddhismus?",
+    "antworten": ["Karma", "Dharma", "Samsara", "Atman"],
+    "richtigeAntwort": "Karma"
+  },
+  {
+    "id": 26,
+    "categorie": "religion",
+    "schwierigkeit": 3,
+    "frage": "Wie heißt das jüdische Neujahrsfest?",
+    "antworten": ["Sukkot", "Rosch ha-Schana", "Simchat Tora", "Chanukka"],
+    "richtigeAntwort": "Rosch ha-Schana"
+  },
+  {
+    "id": 27,
+    "categorie": "religion",
+    "schwierigkeit": 3,
+    "frage": "Wie heißt die mystische Tradition innerhalb des Judentums?",
+    "antworten": ["Kabbala", "Sufismus", "Zen", "Schamanismus"],
+    "richtigeAntwort": "Kabbala"
+  },
+  {
+    "id": 28,
+    "categorie": "religion",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man den Übergang in den christlichen Glauben durch Wasser und Segen?",
+    "antworten": ["Firmung", "Konfirmation", "Taufe", "Kommunion"],
+    "richtigeAntwort": "Taufe"
+  },
+  {
+    "id": 29,
+    "categorie": "religion",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man die christliche Lehre von der Dreieinigkeit Gottes?",
+    "antworten": ["Monotheismus", "Trinität", "Dualismus", "Polytheismus"],
+    "richtigeAntwort": "Trinität"
+  },
+  {
+    "id": 30,
+    "categorie": "religion",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man die buddhistische Gemeinschaft von Mönchen und Nonnen?",
+    "antworten": ["Sangha", "Umma", "Kirche", "Synode"],
+    "richtigeAntwort": "Sangha"
+  },
+
+  {
+    "id": 31,
+    "categorie": "religion",
+    "schwierigkeit": 1,
+    "frage": "Wie nennt man ein religiöses Lied?",
+    "antworten": ["Psalm", "Saga", "Epos", "Sonett"],
+    "richtigeAntwort": "Psalm"
+  },
+  {
+    "id": 32,
+    "categorie": "religion",
+    "schwierigkeit": 1,
+    "frage": "Wie nennt man einen religiösen Führer im Islam?",
+    "antworten": ["Priester", "Mönch", "Imam", "Rabbi"],
+    "richtigeAntwort": "Imam"
+  },
+  {
+    "id": 33,
+    "categorie": "religion",
+    "schwierigkeit": 1,
+    "frage": "Wie nennen Christen ihr Gebetshaus?",
+    "antworten": ["Moschee", "Kirche", "Schrein", "Tempel"],
+    "richtigeAntwort": "Kirche"
+  },
+  {
+    "id": 34,
+    "categorie": "religion",
+    "schwierigkeit": 1,
+    "frage": "Welche Religion verwendet den Begriff 'Amen' am Ende eines Gebetes?",
+    "antworten": ["Nur das Christentum", "Nur der Islam", "Viele Religionen", "Keine Religion"],
+    "richtigeAntwort": "Viele Religionen"
+  },
+
+  {
+    "id": 35,
+    "categorie": "religion",
+    "schwierigkeit": 2,
+    "frage": "Wie heißt das heilige Mahl im Christentum?",
+    "antworten": ["Eucharistie", "Seder", "Iftar", "Langar"],
+    "richtigeAntwort": "Eucharistie"
+  },
+  {
+    "id": 36,
+    "categorie": "religion",
+    "schwierigkeit": 2,
+    "frage": "Wie heißen die 5 Säulen des Islam insgesamt?",
+    "antworten": ["Sharia", "Säulen des Glaubens", "Arkan al-Islam", "Hadith"],
+    "richtigeAntwort": "Arkan al-Islam"
+  },
+  {
+    "id": 37,
+    "categorie": "religion",
+    "schwierigkeit": 2,
+    "frage": "Welche christliche Konfession entstand durch Martin Luther?",
+    "antworten": ["Katholizismus", "Orthodoxie", "Protestantismus", "Anglikanismus"],
+    "richtigeAntwort": "Protestantismus"
+  },
+  {
+    "id": 38,
+    "categorie": "religion",
+    "schwierigkeit": 2,
+    "frage": "Welche Religion verehrt den Gott Vishnu?",
+    "antworten": ["Islam", "Hinduismus", "Sikhismus", "Judentum"],
+    "richtigeAntwort": "Hinduismus"
+  },
+  {
+    "id": 39,
+    "categorie": "religion",
+    "schwierigkeit": 2,
+    "frage": "Wie heißt die wichtigste buddhistische Ethikregel?",
+    "antworten": ["Elf Gebote", "Fünf Silas", "Sieben Tugenden", "Dharma-Kodex"],
+    "richtigeAntwort": "Fünf Silas"
+  },
+
+  {
+    "id": 40,
+    "categorie": "religion",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man die Reise Buddhas zu Erleuchtung?",
+    "antworten": ["Die Pilgerreise", "Der Mittlere Weg", "Die Dharma-Wanderung", "Die Bodhi-Erkenntnis"],
+    "richtigeAntwort": "Der Mittlere Weg"
+  },
+  {
+    "id": 41,
+    "categorie": "religion",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man die Auslegung religiöser Schriften?",
+    "antworten": ["Exegese", "Synopse", "Hermetik", "Philologie"],
+    "richtigeAntwort": "Exegese"
+  },
+  {
+    "id": 42,
+    "categorie": "religion",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man im Islam die Sammlung der überlieferten Aussagen des Propheten?",
+    "antworten": ["Hadith", "Sura", "Fatwa", "Sunna"],
+    "richtigeAntwort": "Hadith"
+  },
+  {
+    "id": 43,
+    "categorie": "religion",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man den buddhistischen Kreislauf von Geburt, Tod und Wiedergeburt?",
+    "antworten": ["Atman", "Samsara", "Moksha", "Dukkha"],
+    "richtigeAntwort": "Samsara"
+  },
+  {
+    "id": 44,
+    "categorie": "religion",
+    "schwierigkeit": 3,
+    "frage": "Wie heißt die jüdische Sammlung religiöser Gesetze?",
+    "antworten": ["Talmud", "Tanach", "Midrasch", "Mischna"],
+    "richtigeAntwort": "Talmud"
+  },
+  {
+    "id": 45,
+    "categorie": "religion",
+    "schwierigkeit": 3,
+    "frage": "Wie heißt die christliche Bewegung der Glaubensmission im 19. Jahrhundert?",
+    "antworten": ["Erweckungsbewegung", "Reformation", "Patristik", "Kanonisierung"],
+    "richtigeAntwort": "Erweckungsbewegung"
+  },
+  {
+    "id": 46,
+    "categorie": "religion",
+    "schwierigkeit": 1,
+    "frage": "Wie nennt man einen Mann, der in einem Kloster lebt?",
+    "antworten": ["Mönch", "Imam", "Druide", "Prophet"],
+    "richtigeAntwort": "Mönch"
+  },
+  {
+    "id": 47,
+    "categorie": "religion",
+    "schwierigkeit": 2,
+    "frage": "Wie heißt das religiöse Oberhaupt im tibetischen Buddhismus?",
+    "antworten": ["Lama", "Guru", "Rabbi", "Priester"],
+    "richtigeAntwort": "Lama"
+  },
+  {
+    "id": 48,
+    "categorie": "religion",
+    "schwierigkeit": 2,
+    "frage": "Welches Symbol steht im Christentum für den Tod und die Auferstehung Jesu?",
+    "antworten": ["Stern", "Kreuz", "Mond", "Rad"],
+    "richtigeAntwort": "Kreuz"
+  },
+  {
+    "id": 49,
+    "categorie": "religion",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man den jüdischen Tag der Versöhnung?",
+    "antworten": ["Chanukka", "Jom Kippur", "Purim", "Sukkot"],
+    "richtigeAntwort": "Jom Kippur"
+  },
+  {
+    "id": 50,
+    "categorie": "religion",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man in vielen Religionen die spirituelle innere Einkehr durch Schweigen?",
+    "antworten": ["Meditation", "Predigt", "Liturgie", "Prozession"],
+    "richtigeAntwort": "Meditation"
+  }
+]

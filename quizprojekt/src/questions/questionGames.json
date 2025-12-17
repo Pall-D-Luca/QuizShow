@@ -1,0 +1,406 @@
+[
+  {
+    "id": 1,
+    "categorie": "videospiele",
+    "schwierigkeit": 1,
+    "frage": "Wie heißt die Videospielkonsole von Nintendo mit abnehmbaren Controllern?",
+    "antworten": ["PlayStation 4", "Xbox One", "Nintendo Switch", "Wii U"],
+    "richtigeAntwort": "Nintendo Switch"
+  },
+  {
+    "id": 2,
+    "categorie": "videospiele",
+    "schwierigkeit": 1,
+    "frage": "Wie heißt der berühmte Klempner aus den Nintendo-Spielen?",
+    "antworten": ["Luigi", "Mario", "Bowser", "Wario"],
+    "richtigeAntwort": "Mario"
+  },
+  {
+    "id": 3,
+    "categorie": "videospiele",
+    "schwierigkeit": 1,
+    "frage": "In welchem Spiel sammelt man Pokébälle und Pokémon?",
+    "antworten": ["Digimon World", "Pokémon", "Monster Hunter", "Yo-Kai Watch"],
+    "richtigeAntwort": "Pokémon"
+  },
+  {
+    "id": 4,
+    "categorie": "videospiele",
+    "schwierigkeit": 1,
+    "frage": "Wie heißt der bekannte Igel aus Sega-Spielen?",
+    "antworten": ["Sonic", "Shadow", "Knuckles", "Tails"],
+    "richtigeAntwort": "Sonic"
+  },
+  {
+    "id": 5,
+    "categorie": "videospiele",
+    "schwierigkeit": 1,
+    "frage": "In welchem Spiel baust du Blöcke und erkundest Welten?",
+    "antworten": ["Fortnite", "Minecraft", "Roblox", "Terraria"],
+    "richtigeAntwort": "Minecraft"
+  },
+  {
+    "id": 6,
+    "categorie": "videospiele",
+    "schwierigkeit": 1,
+    "frage": "Welche Farbe hat Pac-Man?",
+    "antworten": ["Gelb", "Rot", "Blau", "Grün"],
+    "richtigeAntwort": "Gelb"
+  },
+  {
+    "id": 7,
+    "categorie": "videospiele",
+    "schwierigkeit": 1,
+    "frage": "Welches Spiel ist ein Battle-Royale mit bunten Bauten?",
+    "antworten": ["PUBG", "Fortnite", "Apex Legends", "Warzone"],
+    "richtigeAntwort": "Fortnite"
+  },
+  {
+    "id": 8,
+    "categorie": "videospiele",
+    "schwierigkeit": 1,
+    "frage": "Wie heißt die Firma hinter der PlayStation?",
+    "antworten": ["Sony", "Nintendo", "Microsoft", "Sega"],
+    "richtigeAntwort": "Sony"
+  },
+  {
+    "id": 9,
+    "categorie": "videospiele",
+    "schwierigkeit": 1,
+    "frage": "Wie nennt man die virtuelle Währung in Fortnite?",
+    "antworten": ["Robux", "V-Bucks", "Minecoins", "Credits"],
+    "richtigeAntwort": "V-Bucks"
+  },
+  {
+    "id": 10,
+    "categorie": "videospiele",
+    "schwierigkeit": 1,
+    "frage": "Wie heißt der Hauptcharakter in The Legend of Zelda?",
+    "antworten": ["Zelda", "Ganondorf", "Link", "Navi"],
+    "richtigeAntwort": "Link"
+  },
+
+  {
+    "id": 11,
+    "categorie": "videospiele",
+    "schwierigkeit": 2,
+    "frage": "In welchem Spiel jagt man riesige Kreaturen mit Waffen und Fallen?",
+    "antworten": ["Monster Hunter", "Pokémon", "Tomb Raider", "Halo"],
+    "richtigeAntwort": "Monster Hunter"
+  },
+  {
+    "id": 12,
+    "categorie": "videospiele",
+    "schwierigkeit": 2,
+    "frage": "Welche Firma hat die Xbox entwickelt?",
+    "antworten": ["Sony", "Microsoft", "Nintendo", "Valve"],
+    "richtigeAntwort": "Microsoft"
+  },
+  {
+    "id": 13,
+    "categorie": "videospiele",
+    "schwierigkeit": 2,
+    "frage": "Wie heißt das Geisterjagd-Spiel, in dem man Geister mit einem Staubsauger einfängt?",
+    "antworten": ["Luigi's Mansion", "Metroid", "Zelda", "Kirby"],
+    "richtigeAntwort": "Luigi's Mansion"
+  },
+  {
+    "id": 14,
+    "categorie": "videospiele",
+    "schwierigkeit": 2,
+    "frage": "Wie heißt die berühmte Horror-Spielreihe mit Zombie-Ausbrüchen?",
+    "antworten": ["Resident Evil", "Silent Hill", "Outlast", "Dead Space"],
+    "richtigeAntwort": "Resident Evil"
+  },
+  {
+    "id": 15,
+    "categorie": "videospiele",
+    "schwierigkeit": 2,
+    "frage": "In welchem Spiel kämpft man in Teams aus verschiedenen Helden mit Fähigkeiten?",
+    "antworten": ["Overwatch", "Tetris", "Pong", "Need for Speed"],
+    "richtigeAntwort": "Overwatch"
+  },
+  {
+    "id": 16,
+    "categorie": "videospiele",
+    "schwierigkeit": 2,
+    "frage": "Wie heißt das Spiel, in dem man als Mörder oder Überlebender online gegeneinander spielt?",
+    "antworten": ["Dead by Daylight", "Among Us", "Rust", "Fall Guys"],
+    "richtigeAntwort": "Dead by Daylight"
+  },
+  {
+    "id": 17,
+    "categorie": "videospiele",
+    "schwierigkeit": 2,
+    "frage": "Welche Spielreihe dreht sich um das Fangen und Trainieren magischer Kreaturen?",
+    "antworten": ["Pokémon", "Digimon Story", "Dragon Quest Monsters", "Alle genannten"],
+    "richtigeAntwort": "Alle genannten"
+  },
+  {
+    "id": 18,
+    "categorie": "videospiele",
+    "schwierigkeit": 2,
+    "frage": "Welches Spiel findet in einer postapokalyptischen Welt mit Clicker-Monstern statt?",
+    "antworten": ["The Last of Us", "Fallout", "Days Gone", "Metro"],
+    "richtigeAntwort": "The Last of Us"
+  },
+  {
+    "id": 19,
+    "categorie": "videospiele",
+    "schwierigkeit": 2,
+    "frage": "Wie heißt das blockige 2D-Spiel, das Minecraft ähnelt?",
+    "antworten": ["Rust", "Terraria", "Garry's Mod", "Valheim"],
+    "richtigeAntwort": "Terraria"
+  },
+  {
+    "id": 20,
+    "categorie": "videospiele",
+    "schwierigkeit": 2,
+    "frage": "Wie heißt das Teamspiel, in dem man Verdächtige entlarven oder sabotieren muss?",
+    "antworten": ["Fall Guys", "Among Us", "Unturned", "Human Fall Flat"],
+    "richtigeAntwort": "Among Us"
+  },
+
+  {
+    "id": 21,
+    "categorie": "videospiele",
+    "schwierigkeit": 3,
+    "frage": "Wie heißt die künstliche Intelligenz, die den Spieler in Portal begleitet?",
+    "antworten": ["GLaDOS", "Cortana", "Aperture", "Atlas"],
+    "richtigeAntwort": "GLaDOS"
+  },
+  {
+    "id": 22,
+    "categorie": "videospiele",
+    "schwierigkeit": 3,
+    "frage": "Wie heißt der Held der Halo-Serie?",
+    "antworten": ["Master Chief", "Commander Shepard", "Gordon Freeman", "Doom Slayer"],
+    "richtigeAntwort": "Master Chief"
+  },
+  {
+    "id": 23,
+    "categorie": "videospiele",
+    "schwierigkeit": 3,
+    "frage": "Wie heißt die Spielereihe, in der Ezio Auditore vorkommt?",
+    "antworten": ["Assassin's Creed", "The Witcher", "Metal Gear", "Dark Souls"],
+    "richtigeAntwort": "Assassin's Creed"
+  },
+  {
+    "id": 24,
+    "categorie": "videospiele",
+    "schwierigkeit": 3,
+    "frage": "Welche Firma entwickelte das Spiel Half-Life?",
+    "antworten": ["Valve", "EA", "Ubisoft", "Capcom"],
+    "richtigeAntwort": "Valve"
+  },
+  {
+    "id": 25,
+    "categorie": "videospiele",
+    "schwierigkeit": 3,
+    "frage": "Wie heißt die Hauptstadt in The Elder Scrolls V: Skyrim?",
+    "antworten": ["Whiterun", "Solitude", "Windhelm", "Riften"],
+    "richtigeAntwort": "Solitude"
+  },
+  {
+    "id": 26,
+    "categorie": "videospiele",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man das Genre, in dem man ständig stirbt und neu lernt?",
+    "antworten": ["Roguelike", "Simulator", "MOBA", "RTS"],
+    "richtigeAntwort": "Roguelike"
+  },
+  {
+    "id": 27,
+    "categorie": "videospiele",
+    "schwierigkeit": 3,
+    "frage": "Wie heißt die legendäre Waffe von Cloud Strife?",
+    "antworten": ["Buster Sword", "Master Sword", "Dragon Slayer", "Gunblade"],
+    "richtigeAntwort": "Buster Sword"
+  },
+  {
+    "id": 28,
+    "categorie": "videospiele",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man das Open-World-Spiel, in dem man Autos stiehlt?",
+    "antworten": ["GTA", "Need for Speed", "Mafia", "Sleeping Dogs"],
+    "richtigeAntwort": "GTA"
+  },
+  {
+    "id": 29,
+    "categorie": "videospiele",
+    "schwierigkeit": 3,
+    "frage": "Welches Spiel ist bekannt für den Satz 'Praise the Sun'?",
+    "antworten": ["Dark Souls", "Bloodborne", "Elden Ring", "Sekiro"],
+    "richtigeAntwort": "Dark Souls"
+  },
+  {
+    "id": 30,
+    "categorie": "videospiele",
+    "schwierigkeit": 3,
+    "frage": "Wie heißt die dystopische Unterwasserstadt in BioShock?",
+    "antworten": ["Rapture", "Columbia", "Arcadia", "Atlantis"],
+    "richtigeAntwort": "Rapture"
+  },
+
+  {
+    "id": 31,
+    "categorie": "videospiele",
+    "schwierigkeit": 1,
+    "frage": "Welche Farbe hat die Figur Kirby?",
+    "antworten": ["Pink", "Blau", "Gelb", "Rot"],
+    "richtigeAntwort": "Pink"
+  },
+  {
+    "id": 32,
+    "categorie": "videospiele",
+    "schwierigkeit": 1,
+    "frage": "Wie nennt man Spiele, die man nur online mit anderen spielt?",
+    "antworten": ["Singleplayer", "Multiplayer", "Retro", "Indie"],
+    "richtigeAntwort": "Multiplayer"
+  },
+  {
+    "id": 33,
+    "categorie": "videospiele",
+    "schwierigkeit": 1,
+    "frage": "Wie heißt das Haustierwesen in Minecraft?",
+    "antworten": ["Creeper", "Doggo", "Wolf", "Enderman"],
+    "richtigeAntwort": "Wolf"
+  },
+  {
+    "id": 34,
+    "categorie": "videospiele",
+    "schwierigkeit": 1,
+    "frage": "Wie nennt man das Gegeneinander-Spielen in Videospielen?",
+    "antworten": ["Koop", "Versus", "Solo", "Arcade"],
+    "richtigeAntwort": "Versus"
+  },
+  {
+    "id": 35,
+    "categorie": "videospiele",
+    "schwierigkeit": 2,
+    "frage": "Welches Spiel beinhaltet das Farmen von Gemüse und Tierpflege?",
+    "antworten": ["Stardew Valley", "Halo", "Portal", "GTA"],
+    "richtigeAntwort": "Stardew Valley"
+  },
+  {
+    "id": 36,
+    "categorie": "videospiele",
+    "schwierigkeit": 2,
+    "frage": "Welches Horror-Spiel spielt in einer verlassenen Nervenheilanstalt?",
+    "antworten": ["Outlast", "Resident Evil 5", "Subnautica", "Doom"],
+    "richtigeAntwort": "Outlast"
+  },
+  {
+    "id": 37,
+    "categorie": "videospiele",
+    "schwierigkeit": 2,
+    "frage": "Welche Serie wird von CD Projekt Red entwickelt?",
+    "antworten": ["The Witcher", "Halo", "Fable", "Persona"],
+    "richtigeAntwort": "The Witcher"
+  },
+  {
+    "id": 38,
+    "categorie": "videospiele",
+    "schwierigkeit": 2,
+    "frage": "Welche Nintendo-Figur trägt grüne Kleidung und eine Mütze?",
+    "antworten": ["Mario", "Luigi", "Toad", "Bowser"],
+    "richtigeAntwort": "Luigi"
+  },
+  {
+    "id": 39,
+    "categorie": "videospiele",
+    "schwierigkeit": 2,
+    "frage": "Welche Spielereihe ist für ihre extremen Schwierigkeitsgrade bekannt?",
+    "antworten": ["Dark Souls", "Animal Crossing", "Just Dance", "Wii Sports"],
+    "richtigeAntwort": "Dark Souls"
+  },
+
+  {
+    "id": 40,
+    "categorie": "videospiele",
+    "schwierigkeit": 3,
+    "frage": "Wie heißt der Entwickler von Elden Ring?",
+    "antworten": ["FromSoftware", "Konami", "Blizzard", "Bethesda"],
+    "richtigeAntwort": "FromSoftware"
+  },
+  {
+    "id": 41,
+    "categorie": "videospiele",
+    "schwierigkeit": 3,
+    "frage": "Wie heißt die Stadt in GTA V?",
+    "antworten": ["Liberty City", "Vice City", "Los Santos", "San Fierro"],
+    "richtigeAntwort": "Los Santos"
+  },
+  {
+    "id": 42,
+    "categorie": "videospiele",
+    "schwierigkeit": 3,
+    "frage": "Wie heißt die Organisation, die den Protagonisten in Half-Life bekämpft?",
+    "antworten": ["Combine", "Umbrella", "Covenant", "Council"],
+    "richtigeAntwort": "Combine"
+  },
+  {
+    "id": 43,
+    "categorie": "videospiele",
+    "schwierigkeit": 3,
+    "frage": "Wie heißt der berühmte Finalboss aus Undertale?",
+    "antworten": ["Sans", "Flowey", "Asriel", "Toriel"],
+    "richtigeAntwort": "Asriel"
+  },
+  {
+    "id": 44,
+    "categorie": "videospiele",
+    "schwierigkeit": 3,
+    "frage": "Wie heißt das postapokalyptische Rollenspiel mit Atombunker-Thematik?",
+    "antworten": ["Fallout", "Far Cry", "Metro", "Stalker"],
+    "richtigeAntwort": "Fallout"
+  },
+  {
+    "id": 45,
+    "categorie": "videospiele",
+    "schwierigkeit": 1,
+    "frage": "Wie heißt das kleine gelbe Monster in Pokémon?",
+    "antworten": ["Charmander", "Pikachu", "Squirtle", "Mew"],
+    "richtigeAntwort": "Pikachu"
+  },
+  {
+    "id": 46,
+    "categorie": "videospiele",
+    "schwierigkeit": 1,
+    "frage": "Wie nennt man tragbare Spielkonsolen?",
+    "antworten": ["Handhelds", "Desktops", "Portable Stations", "Micros"],
+    "richtigeAntwort": "Handhelds"
+  },
+  {
+    "id": 47,
+    "categorie": "videospiele",
+    "schwierigkeit": 2,
+    "frage": "In welcher Spieleserie sammelt man Power-Ups in Ringen?",
+    "antworten": ["Sonic", "Mario Kart", "Kirby", "Metroid"],
+    "richtigeAntwort": "Sonic"
+  },
+  {
+    "id": 48,
+    "categorie": "videospiele",
+    "schwierigkeit": 2,
+    "frage": "Wie heißt der pinke Schleim-Charakter von Nintendo?",
+    "antworten": ["Kirby", "Yoshi", "Toad", "Luma"],
+    "richtigeAntwort": "Kirby"
+  },
+  {
+    "id": 49,
+    "categorie": "videospiele",
+    "schwierigkeit": 3,
+    "frage": "Welche Spielereihe verwendet Estus-Flakons zur Heilung?",
+    "antworten": ["Dark Souls", "Skyrim", "Dragon Age", "The Witcher"],
+    "richtigeAntwort": "Dark Souls"
+  },
+  {
+    "id": 50,
+    "categorie": "videospiele",
+    "schwierigkeit": 3,
+    "frage": "Wie heißt die Flugstadt aus BioShock Infinite?",
+    "antworten": ["Columbia", "Rapture", "Elysium", "Aether"],
+    "richtigeAntwort": "Columbia"
+  }
+]

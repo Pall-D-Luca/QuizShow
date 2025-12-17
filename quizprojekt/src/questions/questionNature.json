@@ -1,0 +1,514 @@
+[
+  {
+    "id": 1,
+    "categorie": "natur",
+    "schwierigkeit": 1,
+    "frage": "Wie nennt man den Prozess, wodurch Planzen Energie gewinnen",
+    "antworten": ["Photoskopie", "Photokopie", "Photomorphie", "Photosynthese"],
+    "richtigeAntwort": "Photosynthese"
+  },
+  {
+    "id": 2,
+    "categorie": "natur",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man Tiere, die nur frische Pflanzen fressen?",
+    "antworten": ["Vegetarier", "Omnivoren", "Herbivoren", "Detritivore"],
+    "richtigeAntwort": "Herbivoren"
+  },
+  {
+    "id": 3,
+    "categorie": "natur",
+    "schwierigkeit": 2,
+    "frage": "Wie heißt das Gas, das Pflanzen zum Wachsen benötigen?",
+    "antworten": ["Kohlendioxid", "Sauerstoff", "Stickstoff", "Kohlenstoffmonoxid"],
+    "richtigeAntwort": "Kohlendioxid"
+  },
+  {
+    "id": 4,
+    "categorie": "natur",
+    "schwierigkeit": 1,
+    "frage": "Wie nennt man den Lebensraum von Tieren und Pflanzen?",
+    "antworten": ["Habitat", "Territorium", "Kontinent", "Sphäre"],
+    "richtigeAntwort": "Habitat"
+  },
+  {
+    "id": 5,
+    "categorie": "natur",
+    "schwierigkeit": 1,
+    "frage": "Was benötigen Pflanzen zusätzlich zu Wasser und Licht, um zu wachsen?",
+    "antworten": ["Zucker", "Mineralstoffe", "Eisen", "Kohlenhydrate"],
+    "richtigeAntwort": "Mineralstoffe"
+  },
+  {
+    "id": 6,
+    "categorie": "natur",
+    "schwierigkeit": 2,
+    "frage": "Wie nennt man Tiere, die sowohl Pflanzen als auch Fleisch fressen?",
+    "antworten": ["Karnivoren", "Herbivoren", "Omnivoren", "Frugivoren"],
+    "richtigeAntwort": "Omnivoren"
+  },
+  {
+    "id": 7,
+    "categorie": "natur",
+    "schwierigkeit": 2,
+    "frage": "Welche Schicht der Erde ist für Pflanzenwurzeln besonders wichtig?",
+    "antworten": ["Ozeanische Kruste", "Litosphäre", "Humusschicht", "Erdkern"],
+    "richtigeAntwort": "Humusschicht"
+  },
+  {
+    "id": 8,
+    "categorie": "natur",
+    "schwierigkeit": 2,
+    "frage": "Welches Tier ist bekannt dafür, seinen Lebensraum aktiv zu verändern, z. B. durch Dammbau?",
+    "antworten": ["Biber", "Fuchs", "Eichhörnchen", "Dachs"],
+    "richtigeAntwort": "Biber"
+  },
+  {
+    "id": 9,
+    "categorie": "natur",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man die Vielfalt an Arten in einem bestimmten Lebensraum?",
+    "antworten": ["Ökologie", "Biomasse", "Biodiversität", "Symbiose"],
+    "richtigeAntwort": "Biodiversität"
+  },
+  {
+    "id": 10,
+    "categorie": "natur",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man die Beziehung zwischen zwei Lebewesen, von denen beide Vorteile haben?",
+    "antworten": ["Parasitismus", "Mutualismus", "Konkurrenz", "Prädation"],
+    "richtigeAntwort": "Mutualismus"
+  },
+  {
+    "id": 11,
+    "categorie": "natur",
+    "schwierigkeit": 3,
+    "frage": "Welche Energieform treibt den Wasserkreislauf hauptsächlich an?",
+    "antworten": ["Windenergie", "Geothermie", "Sonnenenergie", "Magnetismus"],
+    "richtigeAntwort": "Sonnenenergie"
+  },
+  {
+    "id": 12,
+    "categorie": "natur",
+    "schwierigkeit": 1,
+    "frage": "Wie nennt man den Ort, an dem ein Fluss ins Meer mündet?",
+    "antworten": ["Quelle", "Delta", "Becken", "Kanal"],
+    "richtigeAntwort": "Delta"
+  },
+  {
+    "id": 13,
+    "categorie": "natur",
+    "schwierigkeit": 2,
+    "frage": "Welches Tier kann seine Körpertemperatur nicht selbst regeln?",
+    "antworten": ["Mensch", "Hund", "Eidechse", "Vogel"],
+    "richtigeAntwort": "Eidechse"
+  },
+  {
+    "id": 14,
+    "categorie": "natur",
+    "schwierigkeit": 1,
+    "frage": "Welche Farbe haben die meisten Blätter im Sommer?",
+    "antworten": ["Rot", "Gelb", "Grün", "Blau"],
+    "richtigeAntwort": "Grün"
+  },
+  {
+    "id": 15,
+    "categorie": "natur",
+    "schwierigkeit": 1,
+    "frage": "Wie nennt man das Jungtier eines Frosches?",
+    "antworten": ["Kaulquappe", "Larve", "Raupe", "Küken"],
+    "richtigeAntwort": "Kaulquappe"
+  },
+  {
+    "id": 16,
+    "categorie": "natur",
+    "schwierigkeit": 1,
+    "frage": "Welche Pflanze wächst typischerweise im Wasser?",
+    "antworten": ["Seerose", "Tanne", "Lavendel", "Kaktus"],
+    "richtigeAntwort": "Seerose"
+  },
+  {
+    "id": 17,
+    "categorie": "natur",
+    "schwierigkeit": 1,
+    "frage": "Welche Jahreszeit folgt auf den Sommer?",
+    "antworten": ["Winter", "Frühling", "Herbst", "Sommer"],
+    "richtigeAntwort": "Herbst"
+  },
+  {
+    "id": 18,
+    "categorie": "natur",
+    "schwierigkeit": 1,
+    "frage": "Welche Flüssigkeit fällt aus Wolken?",
+    "antworten": ["Milch", "Wasser", "Öl", "Saft"],
+    "richtigeAntwort": "Wasser"
+  },
+  {
+    "id": 19,
+    "categorie": "natur",
+    "schwierigkeit": 1,
+    "frage": "Was atmen Menschen ein?",
+    "antworten": ["Kohlendioxid", "Stickstoff", "Sauerstoff", "Wasserdampf"],
+    "richtigeAntwort": "Sauerstoff"
+  },
+  {
+    "id": 20,
+    "categorie": "natur",
+    "schwierigkeit": 1,
+    "frage": "Wie nennt man das harte Gehäuse einer Schildkröte?",
+    "antworten": ["Panzer", "Schale", "Hülle", "Kern"],
+    "richtigeAntwort": "Panzer"
+  },
+  {
+    "id": 21,
+    "categorie": "natur",
+    "schwierigkeit": 1,
+    "frage": "Welche Tiere bilden große staatenartige Völker im Bau unter der Erde?",
+    "antworten": ["Bienen", "Wölfe", "Ameisen", "Falken"],
+    "richtigeAntwort": "Ameisen"
+  },
+  {
+    "id": 22,
+    "categorie": "natur",
+    "schwierigkeit": 1,
+    "frage": "Welcher Teil eines Baumes nimmt Wasser aus dem Boden auf?",
+    "antworten": ["Stamm", "Krone", "Wurzeln", "Blätter"],
+    "richtigeAntwort": "Wurzeln"
+  },
+  {
+    "id": 23,
+    "categorie": "natur",
+    "schwierigkeit": 1,
+    "frage": "Welche Pflanzenart hat typischerweise Dornen?",
+    "antworten": ["Rose", "Birke", "Eiche", "Buche"],
+    "richtigeAntwort": "Rose"
+  },
+
+  {
+    "id": 24,
+    "categorie": "natur",
+    "schwierigkeit": 2,
+    "frage": "Wie nennt man das gefrorene Wasser an den Polkappen?",
+    "antworten": ["Frostschnee", "Eisschicht", "Gletscher", "Permafrost"],
+    "richtigeAntwort": "Gletscher"
+  },
+  {
+    "id": 25,
+    "categorie": "natur",
+    "schwierigkeit": 2,
+    "frage": "Welcher Bodentyp ist besonders fruchtbar und dunkel?",
+    "antworten": ["Lehm", "Sand", "Humus", "Ton"],
+    "richtigeAntwort": "Humus"
+  },
+  {
+    "id": 26,
+    "categorie": "natur",
+    "schwierigkeit": 2,
+    "frage": "Wie nennt man das natürliche Zuhause von Bienen?",
+    "antworten": ["Nest", "Stock", "Höhle", "Burg"],
+    "richtigeAntwort": "Stock"
+  },
+  {
+    "id": 27,
+    "categorie": "natur",
+    "schwierigkeit": 2,
+    "frage": "Wie nennt man Pflanzen, die in Wüsten überleben können?",
+    "antworten": ["Hydrophyten", "Xerophyten", "Halophyten", "Mesophyten"],
+    "richtigeAntwort": "Xerophyten"
+  },
+  {
+    "id": 28,
+    "categorie": "natur",
+    "schwierigkeit": 2,
+    "frage": "Wie nennt man die Tiergruppe der Kröten und Frösche?",
+    "antworten": ["Amphibien", "Reptilien", "Säugetiere", "Fische"],
+    "richtigeAntwort": "Amphibien"
+  },
+  {
+    "id": 29,
+    "categorie": "natur",
+    "schwierigkeit": 2,
+    "frage": "Wie heißt der Vorgang, bei dem Wasser zu Wasserdampf wird?",
+    "antworten": ["Kondensation", "Verdunstung", "Filtration", "Destillation"],
+    "richtigeAntwort": "Verdunstung"
+  },
+  {
+    "id": 30,
+    "categorie": "natur",
+    "schwierigkeit": 2,
+    "frage": "Welche Art von Bäumen verliert im Herbst die Blätter?",
+    "antworten": ["Nadelbäume", "Tropenbäume", "Laubbäume", "Mangroven"],
+    "richtigeAntwort": "Laubbäume"
+  },
+  {
+    "id": 31,
+    "categorie": "natur",
+    "schwierigkeit": 2,
+    "frage": "Wie heißt das größte Säugetier der Erde?",
+    "antworten": ["Elefant", "Blauwal", "Giraffe", "Walross"],
+    "richtigeAntwort": "Blauwal"
+  },
+  {
+    "id": 32,
+    "categorie": "natur",
+    "schwierigkeit": 2,
+    "frage": "Welcher Vogel kann nicht fliegen?",
+    "antworten": ["Adler", "Pinguin", "Spatz", "Taube"],
+    "richtigeAntwort": "Pinguin"
+  },
+  {
+    "id": 33,
+    "categorie": "natur",
+    "schwierigkeit": 2,
+    "frage": "Wie nennt man die wissenschaftliche Untersuchung von Pflanzen?",
+    "antworten": ["Zoologie", "Botanik", "Ökonomie", "Genetik"],
+    "richtigeAntwort": "Botanik"
+  },
+
+  {
+    "id": 34,
+    "categorie": "natur",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man die Beziehung, bei der ein Organismus dem anderen schadet, aber selbst profitiert?",
+    "antworten": ["Mutualismus", "Parasitismus", "Neutralismus", "Kommensalismus"],
+    "richtigeAntwort": "Parasitismus"
+  },
+  {
+    "id": 35,
+    "categorie": "natur",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man den Temperaturanstieg der Atmosphäre durch Treibhausgase?",
+    "antworten": ["Thermischer Zyklus", "Klimawandel", "Globale Erhitzung", "Atmosphärische Rotation"],
+    "richtigeAntwort": "Globale Erhitzung"
+  },
+  {
+    "id": 36,
+    "categorie": "natur",
+    "schwierigkeit": 3,
+    "frage": "Welche Pflanzenart lebt in Symbiose mit Stickstoff-fixierenden Bakterien?",
+    "antworten": ["Gräser", "Hülsenfrüchte", "Farne", "Nadelhölzer"],
+    "richtigeAntwort": "Hülsenfrüchte"
+  },
+  {
+    "id": 37,
+    "categorie": "natur",
+    "schwierigkeit": 3,
+    "frage": "Welche Tiergruppe besitzt ein exoskelett?",
+    "antworten": ["Säugetiere", "Vögel", "Insekten", "Reptilien"],
+    "richtigeAntwort": "Insekten"
+  },
+  {
+    "id": 38,
+    "categorie": "natur",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man das Abtragen von Boden durch Wind oder Wasser?",
+    "antworten": ["Sedimentation", "Erosion", "Zersetzung", "Verwitterung"],
+    "richtigeAntwort": "Erosion"
+  },
+  {
+    "id": 39,
+    "categorie": "natur",
+    "schwierigkeit": 3,
+    "frage": "Welche Waldart dominiert in kälteren Klimazonen?",
+    "antworten": ["Regenwald", "Savanne", "Taiga", "Borealer Ackerboden"],
+    "richtigeAntwort": "Taiga"
+  },
+  {
+    "id": 40,
+    "categorie": "natur",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man den natürlichen Vorgang, bei dem abgestorbene Organismen zersetzt werden?",
+    "antworten": ["Kompression", "Zersetzung", "Transformation", "Fusion"],
+    "richtigeAntwort": "Zersetzung"
+  },
+  {
+    "id": 41,
+    "categorie": "natur",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man Tiere, die nachts aktiv sind?",
+    "antworten": ["Tagaktiv", "Dämmerungsaktiv", "Nachaktiv", "Nachtaktiv"],
+    "richtigeAntwort": "Nachtaktiv"
+  },
+  {
+    "id": 42,
+    "categorie": "natur",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man die Umwandlung von festem Wasser direkt zu Wasserdampf?",
+    "antworten": ["Sublimation", "Kondensation", "Verflüssigung", "Dissoziation"],
+    "richtigeAntwort": "Sublimation"
+  },
+
+  {
+    "id": 43,
+    "categorie": "natur",
+    "schwierigkeit": 1,
+    "frage": "Welches Tier hat acht Beine?",
+    "antworten": ["Spinne", "Hund", "Adler", "Maus"],
+    "richtigeAntwort": "Spinne"
+  },
+  {
+    "id": 44,
+    "categorie": "natur",
+    "schwierigkeit": 1,
+    "frage": "Wie nennt man das Haus, das Vögel bauen?",
+    "antworten": ["Nest", "Höhle", "Burg", "Loch"],
+    "richtigeAntwort": "Nest"
+  },
+  {
+    "id": 45,
+    "categorie": "natur",
+    "schwierigkeit": 1,
+    "frage": "Was liefert Bäume Schatten?",
+    "antworten": ["Blätter", "Wurzeln", "Rinde", "Samen"],
+    "richtigeAntwort": "Blätter"
+  },
+  {
+    "id": 46,
+    "categorie": "natur",
+    "schwierigkeit": 1,
+    "frage": "Wie nennt man gefrorenes Wasser?",
+    "antworten": ["Dampf", "Eis", "Nebel", "Tau"],
+    "richtigeAntwort": "Eis"
+  },
+
+  {
+    "id": 47,
+    "categorie": "natur",
+    "schwierigkeit": 2,
+    "frage": "Welches Gas atmen Pflanzen in der Photosynthese ein?",
+    "antworten": ["Sauerstoff", "Kohlendioxid", "Methan", "Wasserstoff"],
+    "richtigeAntwort": "Kohlendioxid"
+  },
+  {
+    "id": 48,
+    "categorie": "natur",
+    "schwierigkeit": 2,
+    "frage": "Welche Körperbedeckung besitzen Vögel?",
+    "antworten": ["Fell", "Schuppen", "Federn", "Haut"],
+    "richtigeAntwort": "Federn"
+  },
+  {
+    "id": 49,
+    "categorie": "natur",
+    "schwierigkeit": 2,
+    "frage": "Wie nennt man die Jahresringe eines Baumes zur Altersbestimmung?",
+    "antworten": ["Chronologie", "Dendrochronologie", "Biometrie", "Holzanalyse"],
+    "richtigeAntwort": "Dendrochronologie"
+  },
+
+  {
+    "id": 50,
+    "categorie": "natur",
+    "schwierigkeit": 3,
+    "frage": "Welches Element ist Hauptbestandteil der Luft?",
+    "antworten": ["Sauerstoff", "Kohlendioxid", "Stickstoff", "Helium"],
+    "richtigeAntwort": "Stickstoff"
+  },
+  {
+    "id": 51,
+    "categorie": "natur",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man die Umwandlung von abgestorbenem Pflanzenmaterial zu Torf?",
+    "antworten": ["Torfung", "Humifizierung", "Sedimentation", "Karbonisierung"],
+    "richtigeAntwort": "Humifizierung"
+  },
+  {
+    "id": 52,
+    "categorie": "natur",
+    "schwierigkeit": 3,
+    "frage": "Welche Pilze leben in Symbiose mit Baumwurzeln?",
+    "antworten": ["Schimmelpilze", "Mykorrhiza-Pilze", "Hefen", "Schlauchpilze"],
+    "richtigeAntwort": "Mykorrhiza-Pilze"
+  },
+  {
+    "id": 53,
+    "categorie": "natur",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man die Pflanzenzone oberhalb der Baumgrenze?",
+    "antworten": ["Tundra", "Steppe", "Savanne", "Alm"],
+    "richtigeAntwort": "Tundra"
+  },
+  {
+    "id": 54,
+    "categorie": "natur",
+    "schwierigkeit": 3,
+    "frage": "Wie heißt die Wissenschaft vom Klima?",
+    "antworten": ["Ökologie", "Meteorologie", "Klimatologie", "Geologie"],
+    "richtigeAntwort": "Klimatologie"
+  },
+  {
+    "id": 55,
+    "categorie": "natur",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man Tiere, die Pflanzen bestäuben?",
+    "antworten": ["Bestäuber", "Produzenten", "Weidegänger", "Filtrierer"],
+    "richtigeAntwort": "Bestäuber"
+  },
+
+  {
+    "id": 56,
+    "categorie": "natur",
+    "schwierigkeit": 1,
+    "frage": "Welche Farbe hat reifer Schnee?",
+    "antworten": ["Schwarz", "Grün", "Weiß", "Grau"],
+    "richtigeAntwort": "Weiß"
+  },
+  {
+    "id": 57,
+    "categorie": "natur",
+    "schwierigkeit": 1,
+    "frage": "Welches Tier miaut?",
+    "antworten": ["Hund", "Katze", "Pferd", "Kuh"],
+    "richtigeAntwort": "Katze"
+  },
+  {
+    "id": 58,
+    "categorie": "natur",
+    "schwierigkeit": 1,
+    "frage": "Was wächst aus einem Samenkorn?",
+    "antworten": ["Ein Stein", "Eine Pflanze", "Eine Wolke", "Ein See"],
+    "richtigeAntwort": "Eine Pflanze"
+  },
+
+  {
+    "id": 59,
+    "categorie": "natur",
+    "schwierigkeit": 2,
+    "frage": "Wie nennt man Tiere, die im Wasser leben?",
+    "antworten": ["Vögel", "Fische", "Säuger", "Reptilien"],
+    "richtigeAntwort": "Fische"
+  },
+  {
+    "id": 60,
+    "categorie": "natur",
+    "schwierigkeit": 2,
+    "frage": "Welche Tiere besitzen Kiemen?",
+    "antworten": ["Vögel", "Säugetiere", "Fische", "Insekten"],
+    "richtigeAntwort": "Fische"
+  },
+
+  {
+    "id": 61,
+    "categorie": "natur",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man die Vielfalt genetischer Merkmale innerhalb einer Art?",
+    "antworten": ["Artvielfalt", "Genetische Diversität", "Populationstypisierung", "Biomvariabilität"],
+    "richtigeAntwort": "Genetische Diversität"
+  },
+  {
+    "id": 62,
+    "categorie": "natur",
+    "schwierigkeit": 3,
+    "frage": "Wie heißt die unterirdische, dauerhafte Frostschicht in kalten Gebieten?",
+    "antworten": ["Packeis", "Permafrost", "Tundra-Eis", "Basalboden"],
+    "richtigeAntwort": "Permafrost"
+  },
+  {
+    "id": 63,
+    "categorie": "natur",
+    "schwierigkeit": 3,
+    "frage": "Wie nennt man die Wanderung bestimmter Tierarten über weite Strecken?",
+    "antworten": ["Migration", "Rotation", "Diffusion", "Projektion"],
+    "richtigeAntwort": "Migration"
+  }
+]
